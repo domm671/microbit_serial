@@ -1,0 +1,13 @@
+# Local West workspace and editor settings
+/.cache/
+/.venv/
+/.vscode/
+/.west/
+/build/
+
+# Dependencies managed by the West manifest
+/bootloader/
+/doc/
+/modules/
+/tools/
+/zephyr/
